@@ -3,8 +3,24 @@ name: PR Checks
 on:
   pull_request:
     branches: [dev, main]
+  push:
+    branches: [dev, main]
+
+permissions:
+  contents: read
 
 jobs:
+  repo-safety:
+    name: Secrets & Partner Data Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scan tracked files
+        run: python scripts/check_repo_safety.py
+
   api-checks:
     name: Backend Lint & Tests (apps/api)
     runs-on: ubuntu-latest
