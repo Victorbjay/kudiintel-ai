@@ -1,0 +1,29 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Local Planning & Scratch
+.planning/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+.pnpm-store/
+
+# Proprietary Partner Data (NEVER commit real customer lists)
+data/private/
+*.csv
+*.xlsx
+!apps/api/tests/fixtures/*.csv

@@ -1,0 +1,12 @@
+# Code Owners for KudiIntel AgriLead
+# Format: <path> <@github-handles>
+
+*                           @Victorbjay
+/apps/api/                  @marube2005 @jezreal-dev @Victorbjay
+/apps/api/app/ai/           @jezreal-dev @Victorbjay
+/apps/api/app/dedup/        @marube2005 @Victorbjay
+/apps/api/app/ingestion/    @jezreal-dev @MGUmar
+/apps/web/                  @Victorbjay @marube2005
+/docs/                      @Victorbjay @MGUmar
+/.github/                   @Victorbjay
+/.claude/                   @Victorbjay

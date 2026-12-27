@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status)",
+      "Bash(git branch *)",
+      "Bash(git diff *)",
+      "Bash(ruff check *)",
+      "Bash(pytest *)",
+      "Bash(pnpm lint)",
+      "Bash(pnpm test)"
+    ],
+    "deny": [
+      "Bash(git push --force * main)",
+      "Bash(git push --force * dev)",
+      "Bash(rm -rf *)"
+    ]
+  }
+}
