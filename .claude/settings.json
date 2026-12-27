@@ -12,7 +12,16 @@
     "deny": [
       "Bash(git push --force * main)",
       "Bash(git push --force * dev)",
-      "Bash(rm -rf *)"
+      "Bash(rm -rf *)",
+      "PowerShell(git push --force * main)",
+      "PowerShell(git push --force * dev)",
+      "PowerShell(git push -f * main)",
+      "PowerShell(git push -f * dev)",
+      "PowerShell(git push * main --force*)",
+      "PowerShell(git push * dev --force*)",
+      "PowerShell(Remove-Item -rf *)",
+      "PowerShell(Remove-Item * -Recurse*)",
+      "PowerShell(Remove-Item -Recurse*)"
     ]
   }
 }

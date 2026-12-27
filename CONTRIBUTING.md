@@ -70,6 +70,14 @@ Use `feature/`, not `feat/`.
 
    Verify that **no secrets, API keys, or proprietary customer lists** are staged or referenced in code. See [`.claude/rules/common/security.md`](.claude/rules/common/security.md).
 
+   Enable the pre-commit check once per clone. CI runs the same script:
+
+   ```bash
+   git config core.hooksPath .githooks
+   ```
+
+   It catches risky file types, known key formats, and Nigerian or Kenyan phone numbers. It cannot recognise a customer by name, so still review any data you add.
+
 6. **Push and open a PR into `dev`**
 
    ```bash

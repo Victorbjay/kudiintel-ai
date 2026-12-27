@@ -24,6 +24,7 @@ Welcome to **KudiIntel AgriLead**! This guide gets all 5 teammates set up quickl
    git clone https://github.com/Victorbjay/kudiintel-ai.git
    cd kudiintel-ai
    git checkout dev
+   git config core.hooksPath .githooks
    ```
 3. **Create `.env` from `.env.example`:**
    ```bash
@@ -40,6 +41,7 @@ Welcome to **KudiIntel AgriLead**! This guide gets all 5 teammates set up quickl
    python -m venv .venv
    # Windows: .venv\Scripts\activate | Mac/Linux: source .venv/bin/activate
    pip install -r requirements.txt
+   # Deduplication work also needs: pip install -r requirements-ml.txt
    uvicorn app.main:app --reload --port 8000
    ```
 6. **Install & Run Frontend (`apps/web`):**

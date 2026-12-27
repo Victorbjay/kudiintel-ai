@@ -1,0 +1,5 @@
+# Local embedding model. Kept apart because it pulls in PyTorch. Regenerate with:
+# uv pip compile requirements-ml.in -o requirements-ml.txt --universal --python-version 3.12
+-c requirements.txt
+-r requirements.in
+sentence-transformers>=3.0
